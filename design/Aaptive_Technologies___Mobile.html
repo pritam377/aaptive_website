@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaptive Technologies — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d5dde81697a47cda===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0B1426',
+        'brand-blue': '#316BFF',
+        'brand-stone': '#F3F2EE',
+        'accent': '#316BFF',
+        'success': '#137333',
+        'warning': '#B06000',
+        'light-primary': '#0B1426',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#131B2E',
+        'light-on-primary-container': '#DAE2FC',
+        'light-secondary': '#004EDC',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#00164D',
+        'light-tertiary': '#594227',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#291802',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#171C23',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D6DAE4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F4FE',
+        'light-surface-container': '#EAEEF8',
+        'light-surface-container-high': '#E4E8F2',
+        'light-surface-container-highest': '#DEE2EC',
+        'light-on-surface': '#171C23',
+        'light-surface-variant': '#E2E2E9',
+        'light-on-surface-variant': '#45464C',
+        'light-outline': '#76777D',
+        'light-outline-variant': '#C6C6CD',
+        'light-inverse-surface': '#2C3138',
+        'light-inverse-on-surface': '#EDF1FB',
+        'light-inverse-primary': '#BEC6DF',
+        'dark-primary': '#BEC6DF',
+        'dark-on-primary': '#131B2E',
+        'dark-primary-container': '#0B1426',
+        'dark-on-primary-container': '#DAE2FC',
+        'dark-secondary': '#B5C4FF',
+        'dark-on-secondary': '#00297B',
+        'dark-secondary-container': '#003CAD',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#E2C19D',
+        'dark-on-tertiary': '#412C13',
+        'dark-tertiary-container': '#412C13',
+        'dark-on-tertiary-container': '#FFDDB8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F141A',
+        'dark-on-background': '#DEE2EC',
+        'dark-surface': '#0F141A',
+        'dark-surface-dim': '#0F141A',
+        'dark-surface-bright': '#343941',
+        'dark-surface-container-lowest': '#090F15',
+        'dark-surface-container-low': '#171C23',
+        'dark-surface-container': '#1B2027',
+        'dark-surface-container-high': '#252A32',
+        'dark-surface-container-highest': '#30353D',
+        'dark-on-surface': '#DEE2EC',
+        'dark-surface-variant': '#45464C',
+        'dark-on-surface-variant': '#C6C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#45464C',
+        'dark-inverse-surface': '#DEE2EC',
+        'dark-inverse-on-surface': '#2C3138',
+        'dark-inverse-primary': '#565E74',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-page-margin-mobile h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJEObKk--p2yzDkoSt4W_Fom5iABjQFEQqkdAazcRA3Gok1sPZyrAZkTRRiw9HgTHmyE709aFWxDA5x93QRa7xiRp3ZCLqgWT9gBtkFLBWv1KyD5kxiuy4U77EBg3VXJbWKiTOH78KP7WHwuQJW7qDfURjC3H0Vv_7Q9AVqEqSssYxLgpbX9Bar1SVF_nm53XyAMQjS69pciVAt0ZPvveIbLquwudv81zaCodKYmpt44ijjn48OKHpcg" alt="Aaptive Technologies" class="h-7 w-auto object-contain" data-stitch-original-src="61af6b8e3045ceb1===../../uploads/screenshot-2026-12-20-at-2-22-19-pm-cf1ce0.png">
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#demo-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+            <span data-design-text-token="label-md">Contact Us</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Mobile Menu with About Us, Services Dropdown, Contact Us -->
+      <nav id="mobile-nav" aria-label="Mobile navigation" hidden class="px-page-margin-mobile py-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+        <a href="../about-us/AboutUs.html" class="py-2 font-label text-label-lg text-light-on-surface">About Us</a>
+
+        <button id="mobile-services-toggle" type="button" aria-expanded="false" class="py-2 flex items-center justify-between font-label text-label-lg text-light-on-surface text-left">
+          <span>Services</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+        </button>
+        <div id="mobile-services-list" hidden class="pl-gutter-md flex flex-col gap-gutter-xs border-l border-light-outline-variant mb-gutter-xs">
+          <a href="../service-cad/CadServices.html" class="py-1.5 font-body text-body-md text-light-on-surface-variant">CAD Services</a>
+          <a href="../service-cae/CaeServices.html" class="py-1.5 font-body text-body-md text-light-on-surface-variant">CAE Services</a>
+          <a href="../service-plm/PlmServices.html" class="py-1.5 font-body text-body-md text-light-on-surface-variant">PLM Services</a>
+          <a href="../service-iot/IotServices.html" class="py-1.5 font-body text-body-md text-light-on-surface-variant">IoT Services</a>
+          <a href="../service-mes/MesServices.html" class="py-1.5 font-body text-body-md text-light-on-surface-variant">MES Services</a>
+          <a href="../service-ai/IndustrialAiServices.html" class="py-1.5 font-body text-body-md text-light-on-surface-variant">Industrial AI Services</a>
+        </div>
+
+        <a href="#demo-form" class="py-2 font-label text-label-lg text-light-secondary">Contact Us</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Mobile Hero -->
+      <section class="bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: badge-status -->
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm">
+            <span data-design-text-token="mono-sm">CAD / CAE</span>
+          </span>
+          <!-- COMPONENT: badge-neutral -->
+          <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container-high text-light-on-surface font-mono text-mono-sm border border-light-outline-variant">
+            <span data-design-text-token="mono-sm">PLM · IOT · MES · AI</span>
+          </span>
+        </div>
+
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Engineering Precision Meets Industrial Intelligence
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Uniting CAD/CAE virtual testing, PLM, IoT, MES, and AI under one technical roof for an end-to-end digital thread.
+        </p>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#services-overview" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">deployed_code</span>
+            <span data-design-text-token="label-lg">Explore Engineering Services</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="../about-us/AboutUs.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg">
+            <span data-design-text-token="label-lg">About Our Practice</span>
+          </a>
+        </div>
+
+        <!-- Mobile Simulation Viewport -->
+        <div class="rounded-lg border border-light-outline-variant bg-light-primary overflow-hidden">
+          <div class="px-gutter-md py-2.5 bg-light-primary-container border-b border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-block w-2 h-2 rounded-full bg-brand-blue" aria-hidden="true"></span>
+              <span class="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">Digital_Thread_v4.mph</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-primary-container tabular-nums" data-design-text-token="mono-sm">CAD · CAE</span>
+          </div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcH4WYk0iofSlBsrehJOPtqio0lQN331po3wAgNv_722sioHzXPjzvQGD1WMhNpIJMDDaTEGbEQaBDCBBsSC4VNwCNzPgqvtP_BHMSuoifNyvQBH0xFo-xkLl59P06tcQbHwEsNOZ1ueF9n4r69fwW0nzEP_0W46kfuIpIAZCL9w5XcEcx9oGbm0FsSp-jLGSIvVB4R3zbGWIFLVrxnKrj48hfrwE2FbkpCerEdxJQ4vTmHjwKrb_CMgikykk" alt="Virtual 3D CAD finite element mesh simulation" class="w-full h-48 object-cover" data-stitch-original-src="f9b52781c925bfb9===../../images/hero_cad_simulation.jpg">
+          <div class="px-gutter-md py-3 bg-light-primary grid grid-cols-3 gap-gutter-sm border-t border-dark-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">STRESS</span>
+              <span class="font-mono text-mono-sm text-light-on-primary tabular-nums" data-design-text-token="mono-sm">184.6 MPa</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">YIELD</span>
+              <span class="font-mono text-mono-sm text-light-on-primary tabular-nums" data-design-text-token="mono-sm">99.2%</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">OEE LIFT</span>
+              <span class="font-mono text-mono-sm text-light-on-primary tabular-nums" data-design-text-token="mono-sm">+18.4%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Enterprise Trust Strip -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant px-page-margin-mobile py-gutter-lg flex flex-col gap-gutter-md">
+        <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+          Trusted by OEM &amp; Tier-1 manufacturing teams
+        </p>
+        <div class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Mahindra</span>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Tata Motors</span>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Toyota</span>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Boeing</span>
+        </div>
+      </section>
+
+      <!-- 6 Services Overview -->
+      <section id="services-overview" class="px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+            Digital thread services
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Tap any practice area to view capabilities, use cases, and core deliverables.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <a href="../service-cad/CadServices.html" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">01 · CAD SERVICES</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Parametric 3D Modeling &amp; MBD</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Automated BOMs, legacy migration, and DFM standardization.</p>
+          </a>
+
+          <a href="../service-cae/CaeServices.html" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">02 · CAE SERVICES</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Structural FEA, Thermal &amp; CFD</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Simulate real-world operating loads before cutting metal.</p>
+          </a>
+
+          <a href="../service-plm/PlmServices.html" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">03 · PLM SERVICES</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">eBOM-to-mBOM Governance</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">One source of truth across engineering, supply chain, and manufacturing.</p>
+          </a>
+
+          <a href="../service-iot/IotServices.html" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">04 · IOT SERVICES</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">OT/IT &amp; Edge Asset Telemetry</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Connect PLCs, CNCs, and legacy machines into real-time visibility.</p>
+          </a>
+
+          <a href="../service-mes/MesServices.html" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">05 · MES SERVICES</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Shop-Floor Execution &amp; OEE</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Digital work instructions, SPC quality, and as-built genealogy.</p>
+          </a>
+
+          <a href="../service-ai/IndustrialAiServices.html" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">06 · INDUSTRIAL AI</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Predictive AI &amp; Copilots</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Domain-grounded AI anchored in CAD, PLM, IoT, and MES data.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Mobile Contact Form -->
+      <section id="demo-form" class="bg-light-surface-container-low border-t border-light-outline-variant px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">
+            Contact our specialists
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Discuss your digital thread roadmap with our engineering leads.
+          </p>
+        </div>
+
+        <form id="mobile-consultation-form" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Company or OEM Name</span>
+            <input type="text" required placeholder="e.g. Mahindra Automotive R&amp;D" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Work Email</span>
+            <input type="email" required placeholder="engineer@company.com" inputmode="email" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Service Interest</span>
+            <select class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              <option>CAD Services</option>
+              <option>CAE Services</option>
+              <option>PLM Services</option>
+              <option>IoT Services</option>
+              <option>MES Services</option>
+              <option>Industrial AI Services</option>
+            </select>
+          </label>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Book Technical Assessment</span>
+          </button>
+          <span id="mobile-form-status" class="font-body text-body-sm text-success" hidden data-design-text-token="body-sm">
+            Request logged. Our engineering team will reach out within 1 business day.
+          </span>
+        </form>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-md">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJEObKk--p2yzDkoSt4W_Fom5iABjQFEQqkdAazcRA3Gok1sPZyrAZkTRRiw9HgTHmyE709aFWxDA5x93QRa7xiRp3ZCLqgWT9gBtkFLBWv1KyD5kxiuy4U77EBg3VXJbWKiTOH78KP7WHwuQJW7qDfURjC3H0Vv_7Q9AVqEqSssYxLgpbX9Bar1SVF_nm53XyAMQjS69pciVAt0ZPvveIbLquwudv81zaCodKYmpt44ijjn48OKHpcg" alt="Aaptive Technologies" class="h-7 w-auto object-contain self-start" data-stitch-original-src="61af6b8e3045ceb1===../../uploads/screenshot-2026-12-20-at-2-22-19-pm-cf1ce0.png">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+        Uniting CAD/CAE, PLM, IoT, MES, and Industrial AI into an end-to-end digital thread.
+      </p>
+      <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">© 2026 Aaptive Technologies</span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var nav = document.getElementById('mobile-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          var isHidden = nav.hasAttribute('hidden');
+          if (isHidden) {
+            nav.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            nav.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var svcToggle = document.getElementById('mobile-services-toggle');
+      var svcList = document.getElementById('mobile-services-list');
+      if (svcToggle && svcList) {
+        svcToggle.addEventListener('click', function () {
+          var isHidden = svcList.hasAttribute('hidden');
+          if (isHidden) {
+            svcList.removeAttribute('hidden');
+            svcToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            svcList.setAttribute('hidden', '');
+            svcToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var form = document.getElementById('mobile-consultation-form');
+      var status = document.getElementById('mobile-form-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
