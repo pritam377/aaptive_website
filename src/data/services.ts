@@ -546,14 +546,6 @@ export const SERVICE_BY_SLUG: Record<ServiceSlug, ServiceItem> = SERVICES.reduce
   {} as Record<ServiceSlug, ServiceItem>
 );
 
-export const TRUSTED_BRANDS = [
-  'Mahindra',
-  'Tata Motors',
-  'Toyota',
-  'Boeing',
-  'L&T Heavy',
-];
-
 export const DELIVERY_PHASES = [
   {
     index: 'Phase 01',

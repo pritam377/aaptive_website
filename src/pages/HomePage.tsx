@@ -7,7 +7,6 @@ import {
   PageRoute,
   SERVICES,
   ServiceSlug,
-  TRUSTED_BRANDS,
 } from '../data/services';
 import { ServiceIcon } from '../components/ServiceIcon';
 import { SmartImage } from '../components/SmartImage';
@@ -123,25 +122,6 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Enterprise Trust Strip */}
-      <section className="bg-light-surface-container-low border-b border-light-outline-variant">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 py-6 md:py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-8">
-          <p className="font-label text-[12px] font-medium text-light-on-surface-variant shrink-0">
-            Trusted by OEM &amp; Tier-1 manufacturing teams
-          </p>
-          <div className="flex flex-wrap items-center gap-x-7 gap-y-2 md:gap-x-10">
-            {TRUSTED_BRANDS.map((brand) => (
-              <span
-                key={brand}
-                className="type-headline-sm text-light-on-surface tracking-tight"
-              >
-                {brand}
-              </span>
-            ))}
           </div>
         </div>
       </section>
